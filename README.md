@@ -14,6 +14,6 @@
 | SS6PlayerForCPP | [SSPlayerForWgpu](https://github.com/cri-middleware/SSPlayerForWgpu) | [日本語](https://cri-middleware.github.io/SSPlayerForWgpu/ja/migration/from-ss6-cpp/) / [English](https://cri-middleware.github.io/SSPlayerForWgpu/migration/from-ss6-cpp/) |
 | SpriteStudio6-SDK, SS6ssbpLib | [SpriteStudio-SDK](https://github.com/cri-middleware/SpriteStudio-SDK) | |
 | Ss6ConverterVer2 | [SSConverterGUI](https://github.com/cri-middleware/SSConverterGUI) | |
-| SS6PlayerForUnrealEngine4 | このアカウントで継続 / Continues here: [SS6PlayerForUnrealEngine4](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4) | |
+| SS6PlayerForUnrealEngine4 | このアカウントで継続 / Continues here: [SS6PlayerForUnrealEngine4](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4)（Unreal Engine 5） | |
 
 新しく対応したエンジン / New platforms: [Godot](https://github.com/cri-middleware/SSPlayerForGodot) · [Flutter](https://github.com/cri-middleware/SSPlayerForFlutter) · [React Native](https://github.com/cri-middleware/SSPlayerForReactNative) · [Ren'Py](https://github.com/cri-middleware/SSPlayerForRenPy)
